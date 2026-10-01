@@ -1,0 +1,18 @@
+{
+  "default_branch": "main",
+  "branches": [
+    "docs/printer-support-note",
+    "main",
+    "origin"
+  ],
+  "parent": {
+    "docs/printer-support-note": "main",
+    "main": null,
+    "origin": "main"
+  },
+  "order": [
+    "main",
+    "docs/printer-support-note",
+    "origin"
+  ]
+}

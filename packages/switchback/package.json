@@ -33,7 +33,7 @@
   },
   "scripts": {
     "prepublishOnly": "pnpm build",
-    "build": "tsup",
+    "build": "node init && tsup",
     "test": "vitest run",
     "typecheck": "tsc --noEmit",
     "gen": "tsx scripts/gen-components.ts",
