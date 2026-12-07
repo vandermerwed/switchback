@@ -11,12 +11,18 @@ on:
       - "packages/switchback/scripts/check-dois.ts"
       - "packages/switchback/scripts/apply-grounding.ts"
       - "packages/switchback/scripts/research/**"
+      - "packages/switchback/src/registry/**"
+      - "packages/switchback/package.json"
+      - "package.json"
+      - "pnpm-lock.yaml"
+      - "pnpm-workspace.yaml"
       - ".github/workflows/research.yml"
   pull_request:
     paths: *research_paths
-  schedule:
-    - cron: "17 5 * * 1"
   workflow_dispatch:
+
+permissions:
+  contents: read
 
 jobs:
   research:
